@@ -1,7 +1,7 @@
 name: actualbudget
 services:
   actual_server:
-    image: actualbudget/actual-server:sha-44146e8-alpine
+    image: actualbudget/actual-server:sha-cb1bfe0-alpine
     ports:
       - '5006:5006'
     env_file:
