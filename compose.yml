@@ -12,7 +12,7 @@ services:
       - traefik
     labels:
       - traefik.enable=true
-      - traefik.http.routers.actualbudget.rule=Host(`actualbudget.localhost`)
+      - traefik.http.routers.actualbudget.rule=Host(`actualbudget.${BASE_DOMAIN:?BASE_DOMAIN must be set}`)
       - traefik.http.services.actualbudget.loadbalancer.server.port=5006
     healthcheck:
       test: ['CMD-SHELL', 'node scripts/health-check.js']
